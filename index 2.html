@@ -1,0 +1,1353 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="description" content="DJ Liza Rodriguez: Brazilian international DJ based in Miami. Circuit, Tribal and House. Tour dates, music, mentorship and bookings." />
+    <link rel="icon" href="data:," />
+    <title>DJ Liza Rodriguez | Official Site</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Michroma&family=Jost:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Cormorant+Garamond:ital,wght@1,500;1,600&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --ink: #050505;
+        --ink-2: #0b0b0b;
+        --navy: #050505;
+        --navy-soft: #1c1c1c;
+        --panel: #101010;
+        --line: rgba(255, 255, 255, 0.16);
+        --burgundy: #2b2b2b;
+        --burgundy-bright: #ffffff;
+        --silver: #d6d6d6;
+        --silver-bright: #ffffff;
+        --text: #f5f5f5;
+        --muted: #a8a8a8;
+        --body-copy: #d9d9d9;
+        --footer-muted: #9a9a9a;
+        --footer-copy: #d6d6d6;
+        --hero-shade-1: rgba(0,0,0,0.78);
+        --hero-shade-2: rgba(0,0,0,0.38);
+        --mentor-1: #161616;
+        --mentor-2: #050505;
+        --radius: 3px;
+        --display: "Michroma", "Jost", sans-serif;
+        --body: "Jost", system-ui, sans-serif;
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--ink);
+        color: var(--text);
+        font-family: var(--body);
+        font-size: 17.5px;
+        font-weight: 400;
+        line-height: 1.65;
+        -webkit-font-smoothing: antialiased;
+      }
+      img { display: block; max-width: 100%; }
+      a { color: inherit; }
+      .wrap { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+
+      /* ---------- Nav ---------- */
+      .nav {
+        position: sticky; top: 0; z-index: 50;
+        background: rgba(0, 0, 0, 0.9);
+        backdrop-filter: blur(12px);
+        border-bottom: 1px solid var(--line);
+      }
+      .nav-inner {
+        display: flex; align-items: center; justify-content: space-between;
+        gap: 16px; min-height: 64px;
+      }
+      .brand {
+        display: inline-flex; align-items: center;
+        font-family: var(--display); font-weight: 400; letter-spacing: 0.06em; font-size: 12.5px;
+        text-transform: uppercase; text-decoration: none; white-space: nowrap;
+        padding: 8px 0;
+      }
+      .brand span { color: var(--silver); }
+      .brand img { height: 44px; width: auto; opacity: 0.94; }
+      .nav-links { display: flex; gap: 4px; flex-wrap: wrap; justify-content: flex-end; }
+      .nav-links a {
+        text-decoration: none; font-size: 13px; font-weight: 500;
+        letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted);
+        padding: 12px 12px; min-height: 44px; display: inline-flex; align-items: center;
+        border-radius: 2px;
+      }
+      .nav-links a:hover { color: var(--silver-bright); }
+      .nav-links a.cta {
+        color: var(--ink); background: var(--silver-bright);
+        padding: 12px 18px; margin-left: 8px;
+      }
+      .nav-links a.cta:hover { background: #ffffff; color: var(--ink); }
+
+      /* ---------- Language switcher: flags at the top ---------- */
+      .lang-switch { display: flex; gap: 6px; flex: none; }
+      .lang-btn {
+        display: inline-flex; align-items: center; gap: 6px;
+        min-height: 40px; padding: 8px 11px; cursor: pointer;
+        background: transparent; color: var(--muted);
+        border: 1px solid var(--line); border-radius: 999px;
+        font-family: var(--body); font-size: 12.5px; font-weight: 600; letter-spacing: 0.08em;
+      }
+      .lang-btn .flag { font-size: 16px; line-height: 1; }
+      .lang-btn:hover { color: var(--text); border-color: var(--silver); }
+      .lang-btn.is-active { background: var(--silver-bright); color: #050505; border-color: var(--silver-bright); }
+      @media (max-width: 640px) {
+        .lang-btn { padding: 8px 8px; font-size: 11.5px; }
+        .lang-btn .flag { font-size: 14px; }
+        .nav-inner { gap: 8px; }
+      }
+
+      /* ---------- Hero: full-width stage banner (Tomorrowland-style) ---------- */
+      .hero {
+        position: relative; overflow: hidden; isolation: isolate;
+        min-height: min(88svh, 780px);
+        display: flex; align-items: center; justify-content: center; text-align: center;
+        border-bottom: 1px solid var(--line); background: #000;
+      }
+      .hero-bg {
+        position: absolute; inset: 0; z-index: -2;
+        width: 100%; height: 100%; object-fit: cover; object-position: center 42%;
+      }
+      .hero-shade {
+        position: absolute; inset: 0; z-index: -1;
+        background: linear-gradient(0deg, var(--hero-shade-1) 0%, var(--hero-shade-2) 48%, rgba(0,0,0,0.30) 100%);
+      }
+      .hero-text {
+        width: 100%; max-width: 980px; margin: 0 auto;
+        padding: 96px 24px 84px;
+        display: flex; flex-direction: column; align-items: center;
+      }
+      .hero-where {
+        font-size: 13px; font-weight: 500; letter-spacing: 0.32em;
+        text-transform: uppercase; color: #ffffff;
+        margin: 0 0 22px;
+      }
+      h1 {
+        margin: 0; font-family: var(--display); font-weight: 400; text-transform: uppercase;
+        font-size: clamp(34px, 6vw, 72px); line-height: 1.08;
+        letter-spacing: 0.02em; color: #ffffff; text-align: center;
+      }
+      h1 .thin { display: block; font-family: var(--body); font-weight: 300; color: rgba(255,255,255,0.88); letter-spacing: 0.58em; font-size: 15px; margin-bottom: 20px; text-indent: 0.58em; }
+      .hero-genres {
+        margin: 26px 0 0; font-family: var(--display); font-size: clamp(11px, 1.3vw, 14px);
+        font-weight: 400; letter-spacing: 0.14em; text-transform: uppercase; line-height: 1.9; color: #fff;
+      }
+      .hero-genres i { color: var(--silver); font-style: normal; padding: 0 6px; }
+      .hero-tag {
+        font-family: "Cormorant Garamond", serif; font-style: italic;
+        font-size: clamp(24px, 2.6vw, 32px); color: #ffffff;
+        margin: 16px 0 0; line-height: 1.25;
+      }
+      .hero-sub { color: rgba(255,255,255,0.86); margin: 12px auto 0; max-width: 52ch; }
+      .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 34px; justify-content: center; }
+      .btn-pill {
+        border-radius: 999px; padding: 14px 32px;
+        background: transparent; color: #ffffff; border: 1.5px solid #ffffff;
+      }
+      .btn-pill:hover { background: #ffffff; color: #050505; }
+      .btn-pill-outline {
+        border-radius: 999px; padding: 14px 32px;
+        background: rgba(0,0,0,0.25); color: #ffffff; border: 1.5px solid rgba(255,255,255,0.65);
+      }
+      .btn-pill-outline:hover { border-color: #ffffff; background: rgba(0,0,0,0.45); }
+      .btn {
+        display: inline-flex; align-items: center; justify-content: center;
+        min-height: 52px; padding: 14px 26px; border-radius: 2px;
+        font-family: var(--display); font-weight: 400; font-size: 11px; letter-spacing: 0.08em;
+        text-transform: uppercase; text-decoration: none; line-height: 1.6; text-align: center;
+        border: 1px solid transparent; cursor: pointer;
+      }
+      .btn-solid { background: #ffffff; color: #050505; }
+      .btn-solid:hover { background: var(--silver); }
+      .btn-ghost { border-color: rgba(255,255,255,0.45); color: #ffffff; background: rgba(0,0,0,0.22); }
+      .btn-ghost:hover { border-color: #ffffff; }
+      .btn-burgundy { background: var(--silver-bright); color: #050505; }
+      .btn-burgundy:hover { background: var(--silver); color: #050505; }
+
+      /* ---------- Logo band ---------- */
+      .logo-band { background: var(--ink); padding: 32px 24px 26px; }
+      .logo-band img { width: min(290px, 58vw); height: auto; margin: 0 auto; }
+
+      /* ---------- Photo banner ---------- */
+      .banner { overflow: hidden; background: #000; border-top: 1px solid var(--line); }
+      .banner-track { display: flex; width: max-content; animation: banner-slide 68s linear infinite; }
+      .banner:hover .banner-track { animation-play-state: paused; }
+      .banner-half { display: flex; gap: 6px; padding-right: 6px; }
+      .banner img { height: clamp(200px, 30vw, 320px); width: auto; max-width: none; }
+      @keyframes banner-slide { to { transform: translateX(-50%); } }
+      @media (prefers-reduced-motion: reduce) { .banner-track { animation: none; } }
+      .banner-cta {
+        display: flex; align-items: center; justify-content: space-between; gap: 18px; flex-wrap: wrap;
+        background: var(--ink-2); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+        padding: 18px max(24px, calc((100vw - 1180px) / 2 + 24px));
+      }
+      .banner-cta p { margin: 0; color: var(--muted); font-size: 15.5px; }
+      .banner-cta p b { color: var(--text); font-weight: 600; letter-spacing: 0.04em; }
+      .banner-cta a {
+        display: inline-flex; align-items: center; gap: 10px; min-height: 48px;
+        padding: 12px 20px; border: 1px solid var(--line); border-radius: 2px;
+        font-family: var(--display); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase;
+        text-decoration: none; color: var(--silver-bright); white-space: nowrap;
+      }
+      .banner-cta a:hover { border-color: var(--silver); }
+
+      /* ---------- Sections ---------- */
+      section { padding: 92px 0; }
+      .sec-head { margin-bottom: 44px; }
+      .sec-label {
+        font-size: 12.5px; font-weight: 500; letter-spacing: 0.32em;
+        text-transform: uppercase; color: var(--burgundy-bright); margin: 0 0 14px;
+        display: flex; align-items: center; gap: 14px;
+      }
+      .sec-label::after { content: ""; width: 44px; height: 1px; background: var(--burgundy); }
+      h2 {
+        margin: 0; font-family: var(--display); font-size: clamp(20px, 2.7vw, 31px); font-weight: 400;
+        text-transform: uppercase; letter-spacing: 0.03em; line-height: 1.3;
+      }
+      .sec-head p { color: var(--muted); max-width: 62ch; margin: 16px 0 0; }
+
+      /* About */
+      .about-grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 56px; align-items: start; }
+      .about-photos { position: relative; margin-bottom: 46px; }
+      .about-main { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: var(--radius); }
+      .about-inset {
+        position: absolute; right: -14px; bottom: -46px; width: 47%;
+        aspect-ratio: 3 / 4; object-fit: cover; border-radius: 2px;
+        border: 6px solid var(--ink);
+      }
+      .about-copy p { margin: 0 0 18px; color: var(--body-copy); font-size: 18px; }
+      .about-copy p:first-child { font-size: 20px; color: var(--text); }
+      .quote {
+        font-family: "Cormorant Garamond", serif; font-style: italic;
+        font-size: clamp(30px, 3.4vw, 42px); line-height: 1.2; color: var(--silver-bright);
+        margin: 34px 0 6px;
+      }
+      .quote-rule { width: 64px; height: 2px; background: var(--burgundy-bright); margin-top: 22px; }
+      .stats {
+        display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px;
+        margin-top: 40px; border-top: 1px solid var(--line); padding-top: 30px;
+      }
+      .stat b { display: block; font-family: var(--display); font-size: 24px; font-weight: 400; color: var(--silver-bright); line-height: 1.2; }
+      .stat span { display: block; margin-top: 8px; font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); }
+
+      /* Tour */
+      .tour-sec { background: var(--ink-2); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+      .tour-list { border-top: 1px solid var(--line); }
+      .tour-row {
+        display: grid; grid-template-columns: 128px 1fr auto; gap: 24px; align-items: center;
+        padding: 24px 6px; border-bottom: 1px solid var(--line);
+      }
+      .tour-date { line-height: 1.3; }
+      .tour-date b { display: block; font-family: var(--display); font-size: 15px; font-weight: 400; letter-spacing: 0.03em; }
+      .tour-date span { font-size: 13px; letter-spacing: 0.22em; color: var(--muted); text-transform: uppercase; }
+      .tour-event b { display: block; font-size: 20px; font-weight: 600; letter-spacing: 0.04em; }
+      .tour-event span { color: var(--muted); font-size: 15px; }
+      .tour-city {
+        font-size: 13px; font-weight: 500; letter-spacing: 0.22em;
+        text-transform: uppercase; color: var(--silver); text-align: right; white-space: nowrap;
+      }
+      .tour-cta { margin-top: 40px; display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
+      .tour-cta p { margin: 0; color: var(--muted); }
+
+      /* Partners */
+      .partners-sec { padding: 72px 0; }
+      .partners-grid {
+        display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; align-items: stretch;
+      }
+      .partner-tile {
+        display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px;
+        background: #000000; border: 1px solid var(--line); border-radius: var(--radius);
+        padding: 26px 20px 20px; min-height: 168px; text-decoration: none;
+      }
+      .partner-tile img {
+        width: 100%; height: 92px; object-fit: contain;
+      }
+      .partner-tile img.tall { height: 108px; }
+      .partner-tile img.invert { filter: invert(1); }
+      .partner-tile img.lift { filter: brightness(1.9); }
+      .partner-tile span {
+        font-size: 11.5px; font-weight: 600; letter-spacing: 0.22em;
+        text-transform: uppercase; color: var(--silver); text-align: center;
+      }
+      a.partner-tile:hover { background: #0d0d0d; border-color: var(--silver); }
+      @media (max-width: 900px) {
+        .partners-grid { grid-template-columns: repeat(2, 1fr); }
+      }
+
+      /* Music / SoundCloud */
+      .sc-embed {
+        background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius);
+        padding: 18px; margin-bottom: 22px;
+      }
+      .sc-embed-head {
+        display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+        padding: 2px 2px 16px;
+      }
+      .sc-embed-head b {
+        font-family: var(--display); font-size: 13px; font-weight: 400; letter-spacing: 0.06em;
+        text-transform: uppercase; color: var(--text); display: block;
+      }
+      .sc-embed-head span { color: var(--muted); font-size: 14.5px; display: block; margin-top: 2px; }
+      .sc-embed-head a {
+        display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 10px 16px;
+        border: 1px solid var(--line); border-radius: 999px; text-decoration: none;
+        font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--silver-bright);
+        white-space: nowrap;
+      }
+      .sc-embed-head a:hover { border-color: var(--silver); }
+      .sc-player { display: block; width: 100%; height: 300px; border: 0; border-radius: 2px; background: #000; }
+      .sc-note { color: var(--muted); font-size: 14.5px; margin: 14px 2px 0; }
+      .sc-note a { color: var(--silver-bright); font-weight: 600; }
+      .music-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 48px; align-items: start; margin-top: 36px; }
+      .music-grid p { color: var(--body-copy); font-size: 18px; margin: 0; }
+      .listen-links { display: flex; flex-direction: column; gap: 14px; }
+      .listen-link {
+        display: flex; align-items: center; justify-content: space-between; gap: 16px;
+        padding: 18px 22px; min-height: 64px; border: 1px solid var(--line);
+        border-radius: var(--radius); text-decoration: none; background: var(--panel);
+      }
+      .listen-link:hover { border-color: var(--silver); }
+      .listen-link b { font-family: var(--display); font-size: 13px; font-weight: 400; letter-spacing: 0.05em; }
+      .listen-link span { color: var(--muted); font-size: 14.5px; display: block; }
+      .listen-link .arrow { font-size: 20px; color: var(--silver); }
+
+      /* Watch / Videos: light click-to-play, nothing downloads until the visitor presses play */
+      .watch-sec { background: var(--ink-2); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+      .video-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; align-items: start; }
+      .video-card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+      .video-card video { width: 100%; height: auto; display: block; background: #000; }
+      .video-facade {
+        position: relative; display: block; width: 100%; padding: 0; margin: 0;
+        border: 0; background: #000; cursor: pointer; font: inherit; color: inherit;
+      }
+      .video-facade img { width: 100%; height: auto; display: block; }
+      .video-facade::after {
+        content: ""; position: absolute; inset: 0;
+        background: linear-gradient(0deg, rgba(0,0,0,0.45) 0%, transparent 42%);
+      }
+      .video-play {
+        position: absolute; left: 50%; top: 50%; z-index: 1;
+        transform: translate(-50%, -50%);
+        width: 68px; height: 68px; border-radius: 50%;
+        background: rgba(255,255,255,0.96); color: #050505;
+        display: flex; align-items: center; justify-content: center;
+        box-shadow: 0 8px 28px rgba(0,0,0,0.45);
+      }
+      .video-play svg { width: 26px; height: 26px; margin-left: 3px; fill: currentColor; }
+      .video-facade:hover .video-play, .video-facade:focus-visible .video-play { background: #ffffff; transform: translate(-50%, -50%) scale(1.06); }
+      .video-facade:focus-visible { outline: 2px solid var(--silver-bright); outline-offset: -2px; }
+      .video-facade-label {
+        position: absolute; left: 16px; bottom: 14px; z-index: 1;
+        font-size: 11.5px; font-weight: 600; letter-spacing: 0.26em; text-transform: uppercase; color: #fff;
+      }
+      a.video-facade { text-decoration: none; color: inherit; }
+      .video-feature { margin-bottom: 24px; }
+      .video-feature .video-facade img { aspect-ratio: 16 / 9; object-fit: cover; }
+      @media (max-width: 1100px) and (min-width: 901px) {
+        .video-grid { grid-template-columns: repeat(2, 1fr); }
+      }
+
+      /* Photoshoots: one cover on the page, full gallery in its own view */
+      [hidden] { display: none !important; }
+      .photos-cover {
+        position: relative; display: block; width: 100%; padding: 0; cursor: pointer;
+        background: #000; border: 1px solid var(--line); border-radius: var(--radius);
+        overflow: hidden; text-align: left; font: inherit; color: inherit;
+      }
+      .photos-cover img { width: 100%; aspect-ratio: 16 / 8; object-fit: cover; object-position: center 22%; display: block; transition: transform 0.6s ease; }
+      .photos-cover:hover img { transform: scale(1.02); }
+      @media (prefers-reduced-motion: reduce) { .photos-cover:hover img { transform: none; } }
+      .photos-cover-shade {
+        position: absolute; inset: 0;
+        background: linear-gradient(0deg, rgba(0,0,0,0.88) 0%, rgba(0,0,0,0.25) 46%, transparent 72%);
+      }
+      .photos-cover-meta {
+        position: absolute; left: 0; right: 0; bottom: 0;
+        display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; flex-wrap: wrap;
+        padding: 30px 32px;
+      }
+      .photos-cover-meta b {
+        display: block; font-family: var(--display); font-weight: 400; text-transform: uppercase;
+        font-size: clamp(17px, 2.4vw, 26px); letter-spacing: 0.04em; line-height: 1.3; color: #fff;
+      }
+      .photos-cover-meta span { display: block; color: var(--silver); margin-top: 6px; font-size: 15.5px; }
+      .photos-cover-open {
+        display: inline-flex; align-items: center; gap: 10px; min-height: 52px;
+        padding: 14px 24px; background: var(--silver-bright); color: var(--ink);
+        font-family: var(--display); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase;
+        border-radius: 2px; white-space: nowrap;
+      }
+      .gallery-view { padding: 56px 0 92px; min-height: 70svh; }
+      .gallery-head {
+        display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; flex-wrap: wrap;
+        margin-bottom: 40px;
+      }
+      .gallery-back {
+        display: inline-flex; align-items: center; gap: 10px; min-height: 48px;
+        padding: 12px 20px; background: transparent; color: var(--silver-bright); cursor: pointer;
+        border: 1px solid var(--line); border-radius: 2px;
+        font-family: var(--display); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase;
+      }
+      .gallery-back:hover { border-color: var(--silver); }
+      .gallery-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+      .gallery-item {
+        margin: 0; background: var(--panel); border: 1px solid var(--line);
+        border-radius: var(--radius); overflow: hidden;
+        display: flex; flex-direction: column;
+      }
+      .gallery-item img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; }
+      .gallery-item a {
+        display: flex; align-items: center; justify-content: center; gap: 8px;
+        min-height: 52px; padding: 12px 16px; margin-top: auto;
+        color: var(--silver-bright); text-decoration: none; font-weight: 600;
+        font-size: 12.5px; letter-spacing: 0.2em; text-transform: uppercase;
+      }
+      .gallery-item a:hover { background: var(--navy-soft); }
+      .video-meta { padding: 18px 20px 20px; }
+      .video-meta b { display: block; font-size: 17px; font-weight: 600; letter-spacing: 0.05em; }
+      .video-meta span { color: var(--muted); font-size: 14.5px; display: block; margin-top: 2px; }
+      .video-tag {
+        display: inline-block; font-size: 11.5px; font-weight: 500; letter-spacing: 0.26em;
+        text-transform: uppercase; color: var(--burgundy-bright); margin-bottom: 8px;
+      }
+
+      /* Mentorship */
+      .mentor-sec {
+        background: linear-gradient(160deg, var(--mentor-1) 0%, var(--mentor-2) 58%, var(--ink) 130%);
+        border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+      }
+      .mentor-grid { display: grid; grid-template-columns: 0.85fr 1.15fr; gap: 56px; align-items: center; }
+      .mentor-photo { border-radius: var(--radius); overflow: hidden; }
+      .mentor-photo img { width: 100%; aspect-ratio: 2 / 3; object-fit: cover; }
+      .mentor-copy p { color: var(--body-copy); font-size: 18px; margin: 0 0 18px; max-width: 56ch; }
+      .mentor-copy .btn { margin-top: 14px; }
+
+      /* Booking / footer */
+      footer { background: var(--navy); padding: 84px 0 0; }
+      .book-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 56px; padding-bottom: 64px; }
+      .book-grid h2 { color: #fff; }
+      .book-grid .lead { color: var(--footer-copy); margin: 16px 0 30px; max-width: 50ch; }
+      .mgmt { font-family: var(--display); font-size: 15px; font-weight: 400; letter-spacing: 0.04em; margin: 0 0 6px; }
+      .mgmt .flag { font-size: 19px; margin-right: 8px; vertical-align: -2px; }
+      .mgmt-sub { color: var(--footer-copy); margin: 0 0 26px; letter-spacing: 0.22em; text-transform: uppercase; font-size: 13px; }
+      .managers { display: flex; flex-direction: column; gap: 18px; }
+      .manager-block {
+        border: 1px solid var(--line); border-radius: var(--radius);
+        padding: 24px 24px 20px; background: rgba(0, 0, 0, 0.28);
+      }
+      .manager-block .mgmt-sub { margin-bottom: 8px; }
+      .manager-region {
+        margin: 0 0 6px; color: var(--silver-bright); font-weight: 600;
+        font-size: 13.5px; letter-spacing: 0.18em; text-transform: uppercase;
+      }
+      .contact-lines { display: flex; flex-direction: column; gap: 6px; }
+      .contact-lines a {
+        color: var(--silver-bright); text-decoration: none; font-weight: 600;
+        padding: 8px 0; min-height: 40px; display: inline-flex; align-items: center; width: fit-content;
+      }
+      .contact-lines a:hover { text-decoration: underline; }
+      .contact-lines small { color: var(--footer-muted); display: block; font-size: 12.5px; letter-spacing: 0.16em; text-transform: uppercase; margin-top: 14px; }
+      .press-note {
+        border: 1px solid var(--line); border-radius: var(--radius);
+        padding: 26px; background: rgba(0, 0, 0, 0.28);
+      }
+      .press-note b { display: block; font-family: var(--display); font-size: 12px; font-weight: 400; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 12px; }
+      .press-note p { margin: 0; color: var(--footer-copy); font-size: 15.5px; }
+      .press-note a { color: var(--silver-bright); font-weight: 700; }
+      .press-btn { margin-top: 18px; width: 100%; }
+      .press-note p a { text-decoration: underline; }
+      /* Booking form */
+      #booking-form { scroll-margin-top: 90px; }
+      footer { scroll-margin-top: 20px; }
+      .booking-form-wrap {
+        border: 1px solid var(--line); border-radius: var(--radius);
+        background: #0b0b0b; padding: 30px; margin: 0 0 64px;
+      }
+      .booking-form-wrap h3 {
+        margin: 0; font-family: var(--display); font-size: 16px; font-weight: 400;
+        letter-spacing: 0.05em; text-transform: uppercase; color: #fff;
+      }
+      .booking-form-wrap > p { color: var(--footer-copy); margin: 10px 0 24px; max-width: 62ch; }
+      .booking-form { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+      .field { display: flex; flex-direction: column; gap: 7px; }
+      .field.full { grid-column: 1 / -1; }
+      .field label { font-size: 12.5px; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; color: var(--silver); }
+      .field input, .field textarea {
+        width: 100%; min-height: 52px; padding: 13px 14px;
+        background: #161616; color: #fff; border: 1px solid var(--line); border-radius: 2px;
+        font-family: var(--body); font-size: 16.5px;
+      }
+      .field textarea { min-height: 120px; resize: vertical; }
+      .field input:focus, .field textarea:focus { outline: 2px solid #fff; outline-offset: 1px; border-color: #fff; }
+      .form-actions { grid-column: 1 / -1; display: flex; align-items: center; gap: 18px; flex-wrap: wrap; margin-top: 4px; }
+      .form-note { color: var(--footer-muted); font-size: 14.5px; margin: 0; max-width: 52ch; }
+      .form-sent { grid-column: 1 / -1; margin: 0; color: #fff; font-weight: 600; }
+      @media (max-width: 700px) { .booking-form { grid-template-columns: 1fr; } .booking-form-wrap { padding: 22px; } }
+      .footer-bar {
+        border-top: 1px solid var(--line);
+        padding: 24px 0 30px; display: flex; justify-content: space-between;
+        gap: 14px; flex-wrap: wrap; align-items: center;
+      }
+      .footer-bar p { margin: 0; color: var(--footer-muted); font-size: 14px; }
+      .footer-social { display: flex; gap: 6px; }
+      .footer-social a {
+        color: var(--silver-bright); text-decoration: none; font-weight: 700; font-size: 13.5px;
+        letter-spacing: 0.08em; text-transform: uppercase; padding: 10px 12px; min-height: 44px;
+        display: inline-flex; align-items: center;
+      }
+      .footer-social a:hover { text-decoration: underline; }
+
+      /* Content is always visible; no scroll-gated reveal. */
+      .reveal { opacity: 1; }
+
+      /* ---------- Mobile ---------- */
+      @media (max-width: 900px) {
+        section { padding: 64px 0; }
+        .hero { min-height: 78svh; }
+        .hero-bg { object-position: center 30%; }
+        .hero-text { padding: 72px 24px 64px; }
+        .about-grid, .music-grid, .mentor-grid, .book-grid { grid-template-columns: 1fr; gap: 36px; }
+        .video-grid { grid-template-columns: 1fr; gap: 24px; max-width: 440px; margin: 0 auto; }
+        .sc-player { height: 240px; }
+        .sc-embed { padding: 14px; }
+        .gallery-grid { grid-template-columns: repeat(2, 1fr); gap: 14px; }
+        .photos-cover img { aspect-ratio: 4 / 5; }
+        .photos-cover-meta { padding: 24px 20px; }
+        .about-inset { right: -6px; }
+        .mentor-photo img { aspect-ratio: 4 / 5; }
+        .stats { grid-template-columns: repeat(3, 1fr); gap: 12px; }
+        .stat b { font-size: 19px; }
+        .tour-row { grid-template-columns: 92px 1fr; gap: 16px; }
+        .tour-city { grid-column: 2; text-align: left; }
+        .nav-links a { padding: 12px 8px; font-size: 12.5px; }
+        .nav-links a.cta { padding: 12px 14px; margin-left: 2px; }
+      }
+      @media (max-width: 480px) {
+        .nav-links a:not(.cta) { display: none; }
+        .nav-links a.cta { display: inline-flex; }
+        .brand { font-size: 9.5px; letter-spacing: 0.03em; }
+        .brand img { height: 34px; }
+        .btn { font-size: 10px; padding: 14px 18px; }
+      }
+    </style>
+  </head>
+  <body>
+
+    <header class="nav">
+      <div class="wrap nav-inner">
+        <a class="brand" href="#top" aria-label="DJ Liza Rodriguez"><img src="assets/logo.png" alt="DJ Liza Rodriguez" /></a>
+        <nav class="nav-links" aria-label="Main">
+          <a href="#about" data-i18n="navAbout">About</a>
+          <a href="#tour" data-i18n="navTour">Tour Dates</a>
+          <a href="#partners" data-i18n="navPartners">Partners</a>
+          <a href="#music" data-i18n="navMusic">Music</a>
+          <a href="#watch" data-i18n="navWatch">Watch</a>
+          <a href="#photos" data-open-gallery data-i18n="navPhotos">Photoshoots</a>
+          <a href="#mentorship" data-i18n="navMentor">Mentorship</a>
+          <a class="cta" href="#booking-form" data-i18n="navBook">Book Now</a>
+        </nav>
+        <div class="lang-switch" role="group" aria-label="Language / Idioma">
+          <button type="button" class="lang-btn is-active" data-set-lang="en" aria-pressed="true"><span class="flag" aria-hidden="true">🇺🇸</span>EN</button>
+          <button type="button" class="lang-btn" data-set-lang="pt" aria-pressed="false"><span class="flag" aria-hidden="true">🇧🇷</span>PT</button>
+          <button type="button" class="lang-btn" data-set-lang="es" aria-pressed="false"><span class="flag" aria-hidden="true">🇪🇸</span>ES</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+
+      <!-- HERO: full-width stage banner, photo across the whole width, title centred on top -->
+      <div class="hero">
+        <img class="hero-bg" src="assets/hero-live-crowd.jpg" alt="DJ Liza Rodriguez seen from behind at the decks, playing to a packed dancefloor under blue and pink club lights" />
+        <div class="hero-shade" aria-hidden="true"></div>
+        <div class="hero-text">
+          <p class="hero-where" data-i18n="heroWhere">Brazilian DJ · Based in Miami</p>
+          <h1><span class="thin">DJ</span>Liza Rodriguez</h1>
+          <p class="hero-genres">Circuit <i>·</i> Tribal <i>·</i> House</p>
+          <p class="hero-tag" data-i18n="heroTag">&ldquo;Elevated experiences through music.&rdquo;</p>
+          <p class="hero-sub" data-i18n="heroSub">14 years of experience as an international DJ.</p>
+          <div class="hero-actions">
+            <a class="btn btn-pill" href="#booking-form" data-i18n="heroBook">Book Now</a>
+            <a class="btn btn-pill-outline" href="#tour" data-i18n="heroTour">Tour Dates</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- LOGO -->
+      <div class="logo-band">
+        <img src="assets/logo.png" alt="DJ Liza Rodriguez official logo, chrome script" />
+      </div>
+
+      <!-- PHOTO BANNER -->
+      <div class="banner" aria-label="Photo highlights from DJ Liza Rodriguez shoots and live sets">
+        <div class="banner-track">
+          <div class="banner-half">
+            <img src="assets/live-pink.jpg" alt="DJ Liza Rodriguez at the CDJs in a pink pearl-embellished outfit under pink club lights" loading="lazy" />
+            <img src="assets/live-fringe.jpg" alt="DJ Liza Rodriguez at the booth in a white fringe dress, hand on the mixer" loading="lazy" />
+            <img src="assets/live-disco.jpg" alt="DJ Liza Rodriguez in a sequin outfit beside a large disco ball" loading="lazy" />
+            <img src="assets/shoot-heart.jpg" alt="DJ Liza Rodriguez with an afro under a neon heart" loading="lazy" />
+            <img src="assets/live.jpg" alt="DJ Liza Rodriguez performing live at the decks" loading="lazy" />
+            <img src="assets/shoot-disco.jpg" alt="DJ Liza Rodriguez in a sequin look among disco balls" loading="lazy" />
+            <img src="assets/shoot-afro.jpg" alt="DJ Liza Rodriguez, afro portrait in a sparkling look" loading="lazy" />
+            <img src="assets/shoot-navy-full.jpg" alt="DJ Liza Rodriguez in a navy sequin dress, full-length studio portrait" loading="lazy" />
+            <img src="assets/mentor.jpg" alt="DJ Liza Rodriguez in a white blazer against a burgundy backdrop" loading="lazy" />
+            <img src="assets/live-2.jpg" alt="DJ Liza Rodriguez performing live under purple and red lights" loading="lazy" />
+            <img src="assets/shoot-shikoba.jpg" alt="DJ Liza Rodriguez in a silver dress, Studio Shikoba shoot" loading="lazy" />
+            <img src="assets/shoot-black-full.jpg" alt="DJ Liza Rodriguez in a black crystal dress with a large bow, full-length portrait" loading="lazy" />
+            <img src="assets/shoot-smoke.jpg" alt="DJ Liza Rodriguez in a black sequin dress with pink smoke" loading="lazy" />
+            <img src="assets/shoot-afro-smile.jpg" alt="DJ Liza Rodriguez smiling with an afro in a sparkling look" loading="lazy" />
+            <img src="assets/shoot-black-front.jpg" alt="DJ Liza Rodriguez in a black crystal dress with a large bow, facing the camera" loading="lazy" />
+            <img src="assets/shoot-holo.jpg" alt="DJ Liza Rodriguez in a holographic dress and white boots" loading="lazy" />
+            <img src="assets/shoot-lime.jpg" alt="DJ Liza Rodriguez in a lime green blazer and holographic skirt" loading="lazy" />
+          </div>
+          <div class="banner-half" aria-hidden="true">
+            <img src="assets/live-pink.jpg" alt="" loading="lazy" />
+            <img src="assets/live-fringe.jpg" alt="" loading="lazy" />
+            <img src="assets/live-disco.jpg" alt="" loading="lazy" />
+            <img src="assets/shoot-heart.jpg" alt="" loading="lazy" />
+            <img src="assets/live.jpg" alt="" loading="lazy" />
+            <img src="assets/shoot-disco.jpg" alt="" loading="lazy" />
+            <img src="assets/shoot-afro.jpg" alt="" loading="lazy" />
+            <img src="assets/shoot-navy-full.jpg" alt="" loading="lazy" />
+            <img src="assets/mentor.jpg" alt="" loading="lazy" />
+            <img src="assets/live-2.jpg" alt="" loading="lazy" />
+            <img src="assets/shoot-shikoba.jpg" alt="" loading="lazy" />
+            <img src="assets/shoot-black-full.jpg" alt="" loading="lazy" />
+            <img src="assets/shoot-smoke.jpg" alt="" loading="lazy" />
+            <img src="assets/shoot-afro-smile.jpg" alt="" loading="lazy" />
+            <img src="assets/shoot-black-front.jpg" alt="" loading="lazy" />
+            <img src="assets/shoot-holo.jpg" alt="" loading="lazy" />
+            <img src="assets/shoot-lime.jpg" alt="" loading="lazy" />
+          </div>
+        </div>
+      </div>
+      <div class="banner-cta">
+        <p><b data-i18n="bannerCtaTitle">Photoshoots</b> &nbsp;<span data-i18n="bannerCtaText">Official photo bank for promoters, press and flyer artwork.</span></p>
+        <a href="#photos" data-open-gallery><span data-i18n="bannerCtaLink">Open the photo bank</span> <span aria-hidden="true">&rarr;</span></a>
+      </div>
+
+      <!-- ABOUT -->
+      <section id="about">
+        <div class="wrap">
+          <div class="about-grid">
+            <div class="about-photos reveal">
+              <img class="about-main" src="assets/about.jpg" alt="DJ Liza Rodriguez in a black crystal dress with a large bow and feather skirt, studio portrait" loading="lazy" />
+              <img class="about-inset" src="assets/about-close.jpg" alt="DJ Liza Rodriguez, close profile portrait with flowing dark hair" loading="lazy" />
+            </div>
+            <div class="about-copy reveal">
+              <div class="sec-head" style="margin-bottom:28px">
+                <p class="sec-label" data-i18n="aboutLabel">About</p>
+                <h2 data-i18n="aboutTitle">The Artist</h2>
+              </div>
+              <p data-i18n="aboutP1">DJ Liza Rodriguez is a Brazilian DJ based in Miami. She plays Circuit, Tribal and House.</p>
+              <p data-i18n="aboutP2">Her career spans nearly 14 years. She has toured internationally since around 2017, already traveling from Brazil to play in Buenos Aires, Argentina, long before Miami became her home base.</p>
+              <p data-i18n="aboutP3">She chooses music with positive, meaningful lyrics, and builds each set track by track for the floor in front of her.</p>
+              <p class="quote" data-i18n="aboutQuote">&ldquo;Music is my medicine.&rdquo;</p>
+              <div class="quote-rule"></div>
+              <div class="stats">
+                <div class="stat"><b>~14</b><span data-i18n="statYears">Years of career</span></div>
+                <div class="stat"><b>2017</b><span data-i18n="statSince">Touring internationally since</span></div>
+                <div class="stat"><b>Miami</b><span data-i18n="statBased">Based in</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TOUR DATES -->
+      <section id="tour" class="tour-sec">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <p class="sec-label" data-i18n="tourLabel">On Tour</p>
+            <h2 data-i18n="tourTitle">Tour Dates</h2>
+            <p data-i18n="tourSub">Confirmed dates, 2026 into 2027.</p>
+          </div>
+          <div class="tour-list reveal">
+            <div class="tour-row">
+              <div class="tour-date"><b><span data-i18n="monthDec">DEC</span> 31</b><span>2026</span></div>
+              <div class="tour-event"><b>Anthem</b><span data-i18n="tourNye">New Year&rsquo;s Eve</span></div>
+              <div class="tour-city">Orlando</div>
+            </div>
+            <div class="tour-row">
+              <div class="tour-date"><b><span data-i18n="monthJan">JAN</span> 01</b><span>2027</span></div>
+              <div class="tour-event"><b>M.E.A.T. XXL</b></div>
+              <div class="tour-city">Miami Beach</div>
+            </div>
+            <div class="tour-row">
+              <div class="tour-date"><b><span data-i18n="monthJan">JAN</span> 02</b><span>2027</span></div>
+              <div class="tour-event"><b>M.E.A.T.</b></div>
+              <div class="tour-city">New York</div>
+            </div>
+            <div class="tour-row">
+              <div class="tour-date"><b><span data-i18n="monthJan">JAN</span> 09</b><span>2027</span></div>
+              <div class="tour-event"><b>The Manor</b></div>
+              <div class="tour-city">Fort Lauderdale</div>
+            </div>
+            <div class="tour-row">
+              <div class="tour-date"><b><span data-i18n="monthJan">JAN</span> 17</b><span>2027</span></div>
+              <div class="tour-event"><b>Mantamar</b></div>
+              <div class="tour-city">Puerto Vallarta</div>
+            </div>
+            <div class="tour-row">
+              <div class="tour-date"><b><span data-i18n="monthMar">MAR</span> 13</b><span>2027</span></div>
+              <div class="tour-event"><b>Requiem for St. Pat&rsquo;s</b><span>Epiphany Center</span></div>
+              <div class="tour-city">Chicago</div>
+            </div>
+            <div class="tour-row">
+              <div class="tour-date"><b><span data-i18n="monthJun">JUN</span> 06</b><span>2027</span></div>
+              <div class="tour-event"><b>Riptide at Aquatica</b><span>One Magical Weekend</span></div>
+              <div class="tour-city">Orlando</div>
+            </div>
+          </div>
+          <div class="tour-cta reveal">
+            <a class="btn btn-solid" href="#booking-form" data-i18n="tourBookBtn">Book Liza for Your Event</a>
+            <p data-i18n="tourAvail">2027 availability is open.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- PARTNERS -->
+      <section id="partners" class="partners-sec">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <p class="sec-label" data-i18n="partnersLabel">Partners</p>
+            <h2 data-i18n="partnersTitle">Partner Brands</h2>
+            <p data-i18n="partnersSub">Parties, venues and agencies Liza works with.</p>
+          </div>
+          <div class="partners-grid reveal">
+            <a class="partner-tile" href="https://meatpartytour.com/" target="_blank" rel="noopener">
+              <img src="assets/partner-meat.png" alt="M.E.A.T. logo" loading="lazy" />
+              <span>M.E.A.T</span>
+            </a>
+            <div class="partner-tile">
+              <img src="assets/partner-dreamland.png" alt="Dreamland logo" loading="lazy" />
+              <span>Dreamland</span>
+            </div>
+            <a class="partner-tile" href="https://www.onemagicalweekend.com" target="_blank" rel="noopener">
+              <img class="tall" src="assets/partner-omw.jpg" alt="One Magical Weekend, OMW Orlando festival logo" loading="lazy" />
+              <span>One Magical Weekend</span>
+            </a>
+            <a class="partner-tile" href="https://www.furball.nyc/upcoming-schedule" target="_blank" rel="noopener">
+              <img src="assets/partner-furball.png" alt="Furball logo" loading="lazy" />
+              <span>Furball NYC</span>
+            </a>
+            <a class="partner-tile" href="http://legacybos.com/" target="_blank" rel="noopener">
+              <img src="assets/partner-legacy.png" alt="Legacy Nightclub, Boston logo" loading="lazy" />
+              <span>Legacy</span>
+            </a>
+            <a class="partner-tile" href="https://www.mantamarvallarta.com/en" target="_blank" rel="noopener">
+              <img class="tall lift" src="assets/partner-mantamar.png" alt="Mantamar Beach Club, Puerto Vallarta logo" loading="lazy" />
+              <span>Mantamar</span>
+            </a>
+            <a class="partner-tile" href="https://www.kineticpresents.com/" target="_blank" rel="noopener">
+              <img class="invert" src="assets/partner-kinetic.png" alt="KINETIC Presents, Washington DC logo" loading="lazy" />
+              <span>Kinetic · Washington DC</span>
+            </a>
+            <a class="partner-tile" href="https://whitepartyglobal.com/" target="_blank" rel="noopener">
+              <img src="assets/partner-whiteparty.png" alt="White Party Palm Springs logo" loading="lazy" />
+              <span>White Party Palm Springs</span>
+            </a>
+            <a class="partner-tile" href="https://circuitparties.com" target="_blank" rel="noopener">
+              <img src="assets/partner-circuitparties.png" alt="Circuit Party Info, Circuit Parties logo" loading="lazy" />
+              <span>Circuit Parties</span>
+            </a>
+            <a class="partner-tile" href="https://www.instagram.com/beatmakersmusicagency" target="_blank" rel="noopener">
+              <img class="invert" src="assets/partner-beatmakers.jpg" alt="Beat Makers Music Agency logo" loading="lazy" />
+              <span>Beat Makers</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- MUSIC / SOUNDCLOUD -->
+      <section id="music">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <p class="sec-label" data-i18n="musicLabel">Listen</p>
+            <h2 data-i18n="musicTitle">Music</h2>
+            <p data-i18n="musicSub">Press play. Her recorded sets and live sessions, streaming direct from SoundCloud.</p>
+          </div>
+
+          <div class="sc-embed reveal">
+            <div class="sc-embed-head">
+              <div>
+                <b>SoundCloud</b>
+                <span>DJ Liza Rodriguez · soundcloud.com/liza-rodriguez</span>
+              </div>
+              <a href="https://soundcloud.com/liza-rodriguez" target="_blank" rel="noopener"><span data-i18n="scOpen">Open SoundCloud</span> <span aria-hidden="true">&rarr;</span></a>
+            </div>
+            <iframe class="sc-player" title="DJ Liza Rodriguez on SoundCloud, listen to her sets" scrolling="no" frameborder="no" allow="autoplay" loading="lazy" src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/liza-rodriguez&amp;color=%23ff5500&amp;auto_play=false&amp;hide_related=false&amp;show_comments=true&amp;show_user=true&amp;show_reposts=false&amp;show_teaser=true&amp;visual=true"></iframe>
+            <p class="sc-note" data-i18n-html="scNote">If the player does not load, listen on <a href="https://soundcloud.com/liza-rodriguez" target="_blank" rel="noopener">soundcloud.com/liza-rodriguez</a>.</p>
+          </div>
+
+          <div class="music-grid">
+            <p class="reveal" data-i18n="musicP">All of Liza&rsquo;s recorded sets live on SoundCloud, including the DIVINE sessions. New sets go up there first. Photos and clips from the road are on Instagram.</p>
+            <div class="listen-links reveal">
+              <a class="listen-link" href="https://soundcloud.com/liza-rodriguez" target="_blank" rel="noopener">
+                <span><b>SoundCloud</b><span data-i18n="listenSets">Listen to her sets</span></span>
+                <span class="arrow" aria-hidden="true">&rarr;</span>
+              </a>
+              <a class="listen-link" href="https://www.instagram.com/djlizarodriguez" target="_blank" rel="noopener">
+                <span><b>Instagram</b><span>@djlizarodriguez</span></span>
+                <span class="arrow" aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- WATCH -->
+      <section id="watch" class="watch-sec">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <p class="sec-label" data-i18n="watchLabel">Watch</p>
+            <h2 data-i18n="watchTitle">On Camera</h2>
+            <p data-i18n="watchSub">The full Ultraviolet digital show, Studio Shikoba, DIVINE, Tour Surya highlights and Festa da Lili.</p>
+          </div>
+
+          <div class="video-card video-feature reveal">
+            <a class="video-facade" href="https://youtu.be/CFVvynAZuPA" target="_blank" rel="noopener" aria-label="Watch Ultraviolet, the full digital show by DJ Liza Rodriguez, on YouTube">
+              <img src="assets/poster-ultraviolet.jpg" alt="Ultraviolet Digital Show cover: Liza Rodriguez in a dark purple sequin look among purple flames" loading="lazy" />
+              <span class="video-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+              <span class="video-facade-label" data-i18n="watchOnYt">Watch on YouTube</span>
+            </a>
+            <div class="video-meta">
+              <span class="video-tag" data-i18n="tagFullShow">Full Show · Digital Show</span>
+              <b>Ultraviolet · Digital Show</b>
+              <span data-i18n="uvDesc">The complete show. Watch it in full on YouTube.</span>
+            </div>
+          </div>
+
+          <div class="video-grid reveal">
+            <div class="video-card">
+              <button type="button" class="video-facade" data-play-video data-src="assets/shikoba-1.mp4" data-poster="assets/poster-shikoba-1.jpg" aria-label="Play video: Studio Shikoba, DJ Liza Rodriguez performing at Studio Shikoba">
+                <img src="assets/poster-shikoba-1.jpg" alt="DJ Liza Rodriguez performing at Studio Shikoba" loading="lazy" />
+                <span class="video-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+                <span class="video-facade-label" data-i18n="playLabel">Play</span>
+              </button>
+              <div class="video-meta">
+                <span class="video-tag" data-i18n="tagStudio">Studio Session</span>
+                <b>Studio Shikoba</b>
+                <span data-i18n="shikobaDesc">Recorded live in studio</span>
+              </div>
+            </div>
+            <div class="video-card">
+              <button type="button" class="video-facade" data-play-video data-src="assets/divine-1.mp4" data-poster="assets/poster-divine-1.jpg" aria-label="Play video: DIVINE, Circuit Session 1 by DJ Liza Rodriguez, video excerpt">
+                <img src="assets/poster-divine-1.jpg" alt="DIVINE, Circuit Session 1 by DJ Liza Rodriguez, video excerpt" loading="lazy" />
+                <span class="video-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+                <span class="video-facade-label" data-i18n="playLabel">Play</span>
+              </button>
+              <div class="video-meta">
+                <span class="video-tag" data-i18n="tagRecorded">Recorded Set</span>
+                <b>DIVINE · Circuit Session 1</b>
+                <span data-i18n="divineDesc">From the DIVINE set · Excerpt</span>
+              </div>
+            </div>
+            <div class="video-card">
+              <button type="button" class="video-facade" data-play-video data-src="assets/tour-surya.mp4" data-poster="assets/poster-tour-surya.jpg" aria-label="Play video: Tour Surya highlights, moments of DJ Liza Rodriguez playing in Brasília, Brazil">
+                <img src="assets/poster-tour-surya.jpg" alt="Close-up of DJ Liza Rodriguez&rsquo;s hand on the mixer, Tour Surya in Brasília" loading="lazy" />
+                <span class="video-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+                <span class="video-facade-label" data-i18n="playLabel">Play</span>
+              </button>
+              <div class="video-meta">
+                <span class="video-tag" data-i18n="tagHighlights">Event Highlights</span>
+                <b>Tour Surya</b>
+                <span data-i18n="tourSuryaDesc">Highlights and moments from the night · Brasília, Brazil</span>
+              </div>
+            </div>
+            <div class="video-card">
+              <a class="video-facade" href="https://www.youtube.com/watch?v=QrxYPUY6P3M" target="_blank" rel="noopener" aria-label="Watch DJ Liza Rodriguez at Festa da Lili on YouTube">
+                <img src="assets/poster-festa-da-lili.jpg" alt="DJ Liza Rodriguez smiling on stage at Festa da Lili" loading="lazy" />
+                <span class="video-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+                <span class="video-facade-label" data-i18n="watchOnYt">Watch on YouTube</span>
+              </a>
+              <div class="video-meta">
+                <span class="video-tag" data-i18n="tagYt">On YouTube</span>
+                <b>Festa da Lili</b>
+                <span data-i18n="festaDesc">Watch the video on YouTube</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PHOTOSHOOTS: one cover photo opens the full gallery -->
+      <section id="photos">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <p class="sec-label" data-i18n="photosLabel">Press Photos</p>
+            <h2 data-i18n="photosTitle">Photoshoots</h2>
+            <p data-i18n="photosSub">Official shoot photos for promoters, press and flyer artwork, in high resolution.</p>
+          </div>
+          <button class="photos-cover reveal" type="button" data-open-gallery aria-haspopup="true">
+            <img src="assets/hero.jpg" alt="DJ Liza Rodriguez in a navy sequin dress with flowing hair" loading="lazy" />
+            <span class="photos-cover-shade" aria-hidden="true"></span>
+            <span class="photos-cover-meta">
+              <span>
+                <b data-i18n="galleryTitle">Photo Gallery</b>
+                <span data-i18n="galleryMeta">15 photos · high resolution</span>
+              </span>
+              <span class="photos-cover-open"><span data-i18n="galleryOpen">Open Gallery</span> <span aria-hidden="true">&rarr;</span></span>
+            </span>
+          </button>
+        </div>
+      </section>
+
+      <!-- MENTORSHIP -->
+      <section id="mentorship" class="mentor-sec">
+        <div class="wrap">
+          <div class="mentor-grid">
+            <div class="mentor-photo reveal">
+              <img src="assets/mentor.jpg" alt="DJ Liza Rodriguez in a white blazer with crystal earrings against a burgundy backdrop" loading="lazy" />
+            </div>
+            <div class="mentor-copy reveal">
+              <div class="sec-head" style="margin-bottom:28px">
+                <p class="sec-label" data-i18n="mentorLabel">The Plus</p>
+                <h2 data-i18n="mentorTitle">Mentorship</h2>
+              </div>
+              <p data-i18n="mentorP1">Liza also mentors DJs who are starting out.</p>
+              <p data-i18n="mentorP2">The mentorship covers what her years on the circuit have taught her: mixing, stage presence, and the business side of the work.</p>
+              <a class="btn btn-burgundy" href="https://muse.ai/s/mentoria-dj-liza-rodriguez-xda6xyxg7axhqxcxv/zgvh6xlnt3VZ30XlvXdlC2-adx73d3f3KCjb7dcc-7g" target="_blank" rel="noopener" data-i18n="mentorBtn">Explore the Mentorship</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- BOOKING / FOOTER -->
+    <footer id="booking">
+      <div class="wrap">
+        <div class="book-grid">
+          <div class="reveal">
+            <p class="sec-label" data-i18n="bookLabel">Bookings</p>
+            <h2 data-i18n="bookTitle">Book DJ Liza Rodriguez</h2>
+            <p class="lead" data-i18n="bookLead">For bookings, availability and press inquiries, contact the management for your region directly.</p>
+            <div class="managers">
+              <div class="manager-block">
+                <p class="mgmt"><span class="flag" aria-hidden="true">🇺🇸</span>Patrick D.</p>
+                <p class="mgmt-sub" data-i18n="mgmtSub">Artist Management</p>
+                <p class="manager-region" data-i18n="patrickRegion">United States · Asia</p>
+                <div class="contact-lines">
+                  <small data-i18n="emailLabel">Email</small>
+                  <a href="mailto:contatodjliza@gmail.com">contatodjliza@gmail.com</a>
+                  <small data-i18n="phoneLabel">Phone / WhatsApp</small>
+                  <a href="tel:+17865482506">+1 (786) 548-2506</a>
+                </div>
+              </div>
+              <div class="manager-block">
+                <p class="mgmt"><span class="flag" aria-hidden="true">🇧🇷</span>Thiago Costa</p>
+                <p class="mgmt-sub" data-i18n="thiagoSub">Artist Management · Beat Makers Music Agency</p>
+                <p class="manager-region" data-i18n="thiagoRegion">Brazil · Europe · and all the other continents</p>
+                <div class="contact-lines">
+                  <small data-i18n="phoneLabel">Phone / WhatsApp</small>
+                  <a href="https://wa.me/5511949028826" target="_blank" rel="noopener">+55 11 94902-8826</a>
+                </div>
+              </div>
+            </div>
+            <div style="margin-top:30px">
+              <a class="btn btn-solid" href="#booking-form" data-i18n="navBook">Book Now</a>
+            </div>
+          </div>
+          <div class="reveal">
+            <div class="press-note">
+              <b data-i18n="pressTitle">Press Kit</b>
+              <p data-i18n-html="pressText">The official press kit (EPK 2026), with full bio and technical rider, opens as a PDF. High-resolution photos live in the <a href="#photos" data-open-gallery>photo bank</a>.</p>
+              <a class="btn btn-solid press-btn" href="assets/DJ-Liza-Rodriguez-Press-Kit-2026-v5.pdf" target="_blank" rel="noopener"><span data-i18n="pressBtn">View Press Kit · PDF</span> <span aria-hidden="true">&rarr;</span></a>
+            </div>
+            <div class="press-note" style="margin-top:18px">
+              <b data-i18n="followTitle">Follow</b>
+              <p>Instagram: @djlizarodriguez<br />SoundCloud: soundcloud.com/liza-rodriguez</p>
+            </div>
+          </div>
+        </div>
+        <div class="booking-form-wrap reveal" id="booking-form">
+          <h3 data-i18n="formTitle">Booking Inquiry</h3>
+          <p data-i18n="formSub">Fill in your event details and send your inquiry to management. Submitting opens your email app with everything ready to send.</p>
+          <form class="booking-form" id="booking-inquiry-form">
+            <div class="field">
+              <label for="bf-name" data-i18n="formName">Your name</label>
+              <input id="bf-name" name="name" type="text" autocomplete="name" required data-i18n-ph="formNamePh" placeholder="Your full name" />
+            </div>
+            <div class="field">
+              <label for="bf-email" data-i18n="formEmail">Your email</label>
+              <input id="bf-email" name="email" type="email" autocomplete="email" required data-i18n-ph="formEmailPh" placeholder="you@example.com" />
+            </div>
+            <div class="field">
+              <label for="bf-date" data-i18n="formDate">Event date</label>
+              <input id="bf-date" name="date" type="date" />
+            </div>
+            <div class="field">
+              <label for="bf-city" data-i18n="formCity">City / Venue</label>
+              <input id="bf-city" name="city" type="text" data-i18n-ph="formCityPh" placeholder="City and venue or party name" />
+            </div>
+            <div class="field full">
+              <label for="bf-message" data-i18n="formMsg">Tell us about the event</label>
+              <textarea id="bf-message" name="message" data-i18n-ph="formMsgPh" placeholder="Event details, expected crowd, set length, anything management should know"></textarea>
+            </div>
+            <div class="form-actions">
+              <button class="btn btn-solid" type="submit" data-i18n="formSend">Send Booking Inquiry</button>
+              <p class="form-note" data-i18n="formNote">Prefer email or WhatsApp? United States and Asia: Patrick D. · contatodjliza@gmail.com · +1 (786) 548-2506. Brazil, Europe and all other continents: Thiago Costa on WhatsApp +55 11 94902-8826</p>
+            </div>
+            <p class="form-sent" id="form-sent" hidden data-i18n="formSent">Opening your email app with your inquiry ready to send…</p>
+          </form>
+        </div>
+        <div class="footer-bar">
+          <p data-i18n="rights">&copy; 2026 DJ Liza Rodriguez. All rights reserved.</p>
+          <div class="footer-social">
+            <a href="https://www.instagram.com/djlizarodriguez" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://soundcloud.com/liza-rodriguez" target="_blank" rel="noopener">SoundCloud</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- PHOTO GALLERY VIEW -->
+    <div id="gallery-view" class="gallery-view" hidden>
+      <div class="wrap">
+        <div class="gallery-head">
+          <div>
+            <p class="sec-label" data-i18n="photosLabel">Press Photos</p>
+            <h2 data-i18n="photosTitle">Photoshoots</h2>
+            <p style="color:var(--muted); margin:14px 0 0;" data-i18n="galSub">Official photos in high resolution. Tap download on any photo to save it.</p>
+          </div>
+          <button class="gallery-back" type="button" data-close-gallery><span aria-hidden="true">&larr;</span> <span data-i18n="galBack">Back to site</span></button>
+        </div>
+        <div class="gallery-grid">
+          <figure class="gallery-item">
+            <img src="assets/hero.jpg" alt="DJ Liza Rodriguez in a navy sequin dress with flowing hair" loading="lazy" />
+            <a href="assets/hero.jpg" download><span aria-hidden="true">&darr;</span> <span data-i18n="download">Download</span></a>
+          </figure>
+          <figure class="gallery-item">
+            <img src="assets/shoot-navy-full.jpg" alt="DJ Liza Rodriguez in a navy sequin dress, full-length studio portrait" loading="lazy" />
+            <a href="assets/shoot-navy-full.jpg" download><span aria-hidden="true">&darr;</span> <span data-i18n="download">Download</span></a>
+          </figure>
+          <figure class="gallery-item">
+            <img src="assets/shoot-heart.jpg" alt="DJ Liza Rodriguez with an afro, seated under a neon heart in glitter boots" loading="lazy" />
+            <a href="assets/shoot-heart.jpg" download><span aria-hidden="true">&darr;</span> <span data-i18n="download">Download</span></a>
+          </figure>
+          <figure class="gallery-item">
+            <img src="assets/shoot-disco.jpg" alt="DJ Liza Rodriguez in a multicolor sequin look among disco balls" loading="lazy" />
+            <a href="assets/shoot-disco.jpg" download><span aria-hidden="true">&darr;</span> <span data-i18n="download">Download</span></a>
+          </figure>
+          <figure class="gallery-item">
+            <img src="assets/shoot-afro.jpg" alt="DJ Liza Rodriguez, afro portrait in a sparkling long-sleeve look" loading="lazy" />
+            <a href="assets/shoot-afro.jpg" download><span aria-hidden="true">&darr;</span> <span data-i18n="download">Download</span></a>
+          </figure>
+          <figure class="gallery-item">
+            <img src="assets/shoot-afro-smile.jpg" alt="DJ Liza Rodriguez smiling with an afro in a sparkling long-sleeve look" loading="lazy" />
+            <a href="assets/shoot-afro-smile.jpg" download><span aria-hidden="true">&darr;</span> <span data-i18n="download">Download</span></a>
+          </figure>
+          <figure class="gallery-item">
+            <img src="assets/shoot-shikoba.jpg" alt="DJ Liza Rodriguez in a silver dress in profile, Studio Shikoba shoot" loading="lazy" />
+            <a href="assets/shoot-shikoba.jpg" download><span aria-hidden="true">&darr;</span> <span data-i18n="download">Download</span></a>
+          </figure>
+          <figure class="gallery-item">
+            <img src="assets/about.jpg" alt="DJ Liza Rodriguez in a black crystal dress with a large bow and feather skirt, hands in her hair" loading="lazy" />
+            <a href="assets/about.jpg" download><span aria-hidden="true">&darr;</span> <span data-i18n="download">Download</span></a>
+          </figure>
+          <figure class="gallery-item">
+            <img src="assets/about-close.jpg" alt="DJ Liza Rodriguez, close profile portrait with flowing dark hair" loading="lazy" />
+            <a href="assets/about-close.jpg" download><span aria-hidden="true">&darr;</span> <span data-i18n="download">Download</span></a>
+          </figure>
+          <figure class="gallery-item">
+            <img src="assets/shoot-black-full.jpg" alt="DJ Liza Rodriguez in a black crystal dress with a large bow, feather skirt and fishnet tights, full-length portrait" loading="lazy" />
+            <a href="assets/shoot-black-full.jpg" download><span aria-hidden="true">&darr;</span> <span data-i18n="download">Download</span></a>
+          </figure>
+          <figure class="gallery-item">
+            <img src="assets/shoot-black-front.jpg" alt="DJ Liza Rodriguez in a black crystal dress with a large bow and feather skirt, facing the camera" loading="lazy" />
+            <a href="assets/shoot-black-front.jpg" download><span aria-hidden="true">&darr;</span> <span data-i18n="download">Download</span></a>
+          </figure>
+          <figure class="gallery-item">
+            <img src="assets/shoot-smoke.jpg" alt="DJ Liza Rodriguez in a black sequin dress with pink smoke, tattooed arm visible" loading="lazy" />
+            <a href="assets/shoot-smoke.jpg" download><span aria-hidden="true">&darr;</span> <span data-i18n="download">Download</span></a>
+          </figure>
+          <figure class="gallery-item">
+            <img src="assets/mentor.jpg" alt="DJ Liza Rodriguez in a white blazer with crystal earrings against a burgundy backdrop" loading="lazy" />
+            <a href="assets/mentor.jpg" download><span aria-hidden="true">&darr;</span> <span data-i18n="download">Download</span></a>
+          </figure>
+          <figure class="gallery-item">
+            <img src="assets/shoot-holo.jpg" alt="DJ Liza Rodriguez in a holographic dress and white boots, high ponytail" loading="lazy" />
+            <a href="assets/shoot-holo.jpg" download><span aria-hidden="true">&darr;</span> <span data-i18n="download">Download</span></a>
+          </figure>
+          <figure class="gallery-item">
+            <img src="assets/shoot-lime.jpg" alt="DJ Liza Rodriguez in a lime green cropped blazer with a holographic skirt" loading="lazy" />
+            <a href="assets/shoot-lime.jpg" download><span aria-hidden="true">&darr;</span> <span data-i18n="download">Download</span></a>
+          </figure>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      (function () {
+        // Languages: the whole site shows ONE language at a time.
+        // English is the default; the flag buttons at the top switch everything
+        // to Portuguese or Spanish. In-memory only, per visit.
+        var SC_LINK = '<a href="https://soundcloud.com/liza-rodriguez" target="_blank" rel="noopener">soundcloud.com/liza-rodriguez</a>';
+        var PB_LINK_OPEN = '<a href="#photos" data-open-gallery>';
+        var dict = {
+          en: {
+            navAbout: "About", navTour: "Tour Dates", navPartners: "Partners", navMusic: "Music", navWatch: "Watch", navPhotos: "Photoshoots", navMentor: "Mentorship", navBook: "Book Now",
+            heroWhere: "Brazilian DJ · Based in Miami", heroTag: "\u201CElevated experiences through music.\u201D",
+            heroSub: "14 years of experience as an international DJ.",
+            heroBook: "Book Now", heroTour: "Tour Dates",
+            bannerCtaTitle: "Photoshoots", bannerCtaText: "Official photo bank for promoters, press and flyer artwork.", bannerCtaLink: "Open the photo bank",
+            aboutLabel: "About", aboutTitle: "The Artist",
+            aboutP1: "DJ Liza Rodriguez is a Brazilian DJ based in Miami. She plays Circuit, Tribal and House.",
+            aboutP2: "Her career spans nearly 14 years. She has toured internationally since around 2017, already traveling from Brazil to play in Buenos Aires, Argentina, long before Miami became her home base.",
+            aboutP3: "She chooses music with positive, meaningful lyrics, and builds each set track by track for the floor in front of her.",
+            aboutQuote: "\u201CMusic is my medicine.\u201D",
+            statYears: "Years of career", statSince: "Touring internationally since", statBased: "Based in",
+            tourLabel: "On Tour", tourTitle: "Tour Dates", tourSub: "Confirmed dates, 2026 into 2027.", tourNye: "New Year\u2019s Eve",
+            tourBookBtn: "Book Liza for Your Event", tourAvail: "2027 availability is open.",
+            monthDec: "DEC", monthJan: "JAN", monthMar: "MAR", monthJun: "JUN",
+            partnersLabel: "Partners", partnersTitle: "Partner Brands", partnersSub: "Parties, venues and agencies Liza works with.",
+            musicLabel: "Listen", musicTitle: "Music", musicSub: "Press play. Her recorded sets and live sessions, streaming direct from SoundCloud.",
+            scOpen: "Open SoundCloud", scNote: "If the player does not load, listen on " + SC_LINK + ".",
+            musicP: "All of Liza\u2019s recorded sets live on SoundCloud, including the DIVINE sessions. New sets go up there first. Photos and clips from the road are on Instagram.",
+            listenSets: "Listen to her sets",
+            watchLabel: "Watch", watchTitle: "On Camera", watchSub: "The full Ultraviolet digital show, Studio Shikoba, DIVINE, Tour Surya highlights and Festa da Lili.",
+            watchOnYt: "Watch on YouTube", playLabel: "Play",
+            tagFullShow: "Full Show · Digital Show", uvDesc: "The complete show. Watch it in full on YouTube.",
+            tagStudio: "Studio Session", shikobaDesc: "Recorded live in studio",
+            tagRecorded: "Recorded Set", divineDesc: "From the DIVINE set · Excerpt",
+            tagHighlights: "Event Highlights", tourSuryaDesc: "Highlights and moments from the night · Brasília, Brazil",
+            tagYt: "On YouTube", festaDesc: "Watch the video on YouTube",
+            photosLabel: "Press Photos", photosTitle: "Photoshoots", photosSub: "Official shoot photos for promoters, press and flyer artwork, in high resolution.",
+            galleryTitle: "Photo Gallery", galleryMeta: "15 photos · high resolution", galleryOpen: "Open Gallery",
+            mentorLabel: "The Plus", mentorTitle: "Mentorship",
+            mentorP1: "Liza also mentors DJs who are starting out.",
+            mentorP2: "The mentorship covers what her years on the circuit have taught her: mixing, stage presence, and the business side of the work.",
+            mentorBtn: "Explore the Mentorship",
+            bookLabel: "Bookings", bookTitle: "Book DJ Liza Rodriguez", bookLead: "For bookings, availability and press inquiries, contact the management for your region directly.",
+            mgmtSub: "Artist Management", patrickRegion: "United States · Asia", thiagoSub: "Artist Management · Beat Makers Music Agency", thiagoRegion: "Brazil · Europe · and all the other continents", emailLabel: "Email", phoneLabel: "Phone / WhatsApp",
+            pressTitle: "Press Kit", pressBtn: "View Press Kit · PDF", pressText: "The official press kit (EPK 2026), with full bio and technical rider, opens as a PDF. High-resolution photos live in the " + PB_LINK_OPEN + "photo bank</a>.",
+            formTitle: "Booking Inquiry", formSub: "Fill in your event details and send your inquiry to management. Submitting opens your email app with everything ready to send.", formName: "Your name", formNamePh: "Your full name", formEmail: "Your email", formEmailPh: "you@example.com", formDate: "Event date", formCity: "City / Venue", formCityPh: "City and venue or party name", formMsg: "Tell us about the event", formMsgPh: "Event details, expected crowd, set length, anything management should know", formSend: "Send Booking Inquiry", formNote: "Prefer email or WhatsApp? United States and Asia: Patrick D. · contatodjliza@gmail.com · +1 (786) 548-2506. Brazil, Europe and all other continents: Thiago Costa on WhatsApp +55 11 94902-8826", formSent: "Opening your email app with your inquiry ready to send\u2026",
+            followTitle: "Follow", rights: "\u00A9 2026 DJ Liza Rodriguez. All rights reserved.",
+            galSub: "Official photos in high resolution. Tap download on any photo to save it.", galBack: "Back to site", download: "Download"
+          },
+          pt: {
+            navAbout: "Sobre", navTour: "Datas", navPartners: "Parceiros", navMusic: "Música", navWatch: "Vídeos", navPhotos: "Ensaios", navMentor: "Mentoria", navBook: "Contrate",
+            heroWhere: "DJ Brasileira · Base em Miami", heroTag: "\u201CExperiências elevadas através da música.\u201D",
+            heroSub: "14 anos de experiência como DJ internacional.",
+            heroBook: "Contrate Agora", heroTour: "Datas da Turnê",
+            bannerCtaTitle: "Ensaios", bannerCtaText: "Banco de fotos oficiais para contratantes, imprensa e arte de flyer.", bannerCtaLink: "Acessar o banco de fotos",
+            aboutLabel: "Sobre", aboutTitle: "A Artista",
+            aboutP1: "DJ Liza Rodriguez é uma DJ brasileira baseada em Miami. Ela toca Circuit, Tribal e House.",
+            aboutP2: "Sua carreira soma quase 14 anos. Ela faz turnês internacionais desde cerca de 2017, já viajando do Brasil para tocar em Buenos Aires, Argentina, muito antes de Miami virar sua base.",
+            aboutP3: "Ela escolhe músicas com letras positivas e significativas, e constrói cada set faixa a faixa para a pista à sua frente.",
+            aboutQuote: "\u201CA música é o meu remédio.\u201D",
+            statYears: "Anos de carreira", statSince: "Em turnês internacionais desde", statBased: "Base em",
+            tourLabel: "Em Turnê", tourTitle: "Datas da Turnê", tourSub: "Datas confirmadas, de 2026 a 2027.", tourNye: "Réveillon",
+            tourBookBtn: "Contrate Liza para o Seu Evento", tourAvail: "Agenda de 2027 aberta.",
+            monthDec: "DEZ", monthJan: "JAN", monthMar: "MAR", monthJun: "JUN",
+            partnersLabel: "Parceiros", partnersTitle: "Marcas Parceiras", partnersSub: "Festas, casas e agências com as quais Liza trabalha.",
+            musicLabel: "Ouça", musicTitle: "Música", musicSub: "Aperte o play. Seus sets gravados e sessões ao vivo, direto do SoundCloud.",
+            scOpen: "Abrir o SoundCloud", scNote: "Se o player não carregar, ouça em " + SC_LINK + ".",
+            musicP: "Todos os sets gravados da Liza estão no SoundCloud, incluindo as sessões DIVINE. Os sets novos sobem lá primeiro. Fotos e clipes da estrada estão no Instagram.",
+            listenSets: "Ouça os sets dela",
+            watchLabel: "Assista", watchTitle: "Em Vídeo", watchSub: "O show digital completo Ultraviolet, Studio Shikoba, DIVINE, destaques da Tour Surya e Festa da Lili.",
+            watchOnYt: "Assistir no YouTube", playLabel: "Tocar",
+            tagFullShow: "Show Completo · Show Digital", uvDesc: "O show completo. Assista na íntegra no YouTube.",
+            tagStudio: "Sessão de Estúdio", shikobaDesc: "Gravado ao vivo em estúdio",
+            tagRecorded: "Set Gravado", divineDesc: "Do set DIVINE · Trecho",
+            tagHighlights: "Destaques do Evento", tourSuryaDesc: "Destaques e momentos da noite · Brasília, Brasil",
+            tagYt: "No YouTube", festaDesc: "Assista ao vídeo no YouTube",
+            photosLabel: "Fotos de Imprensa", photosTitle: "Ensaios", photosSub: "Fotos oficiais dos ensaios para contratantes, imprensa e arte de flyer, em alta resolução.",
+            galleryTitle: "Galeria de Fotos", galleryMeta: "15 fotos · alta resolução", galleryOpen: "Abrir a Galeria",
+            mentorLabel: "O Plus", mentorTitle: "Mentoria",
+            mentorP1: "Liza também mentora DJs que estão começando.",
+            mentorP2: "A mentoria cobre o que seus anos no circuito ensinaram: mixagem, presença de palco e o lado business do trabalho.",
+            mentorBtn: "Conheça a Mentoria",
+            bookLabel: "Contratações", bookTitle: "Contrate DJ Liza Rodriguez", bookLead: "Para contratações, disponibilidade e imprensa, fale direto com o management da sua região.",
+            mgmtSub: "Management Artístico", patrickRegion: "Estados Unidos · Ásia", thiagoSub: "Management Artístico · Beat Makers Music Agency", thiagoRegion: "Brasil · Europa · e todos os outros continentes", emailLabel: "E-mail", phoneLabel: "Telefone / WhatsApp",
+            pressTitle: "Press Kit", pressBtn: "Ver o Press Kit · PDF", pressText: "O press kit oficial (EPK 2026), com bio completa e rider técnico, abre em PDF. As fotos em alta resolução estão no " + PB_LINK_OPEN + "banco de fotos</a>.",
+            formTitle: "Solicitação de Contratação", formSub: "Preencha os dados do seu evento e envie sua solicitação ao management. Ao enviar, seu app de e-mail abre com tudo pronto para enviar.", formName: "Seu nome", formNamePh: "Seu nome completo", formEmail: "Seu e-mail", formEmailPh: "voce@exemplo.com", formDate: "Data do evento", formCity: "Cidade / Casa", formCityPh: "Cidade e casa ou nome da festa", formMsg: "Conte sobre o evento", formMsgPh: "Detalhes do evento, público esperado, duração do set, tudo que o management precisa saber", formSend: "Enviar Solicitação", formNote: "Prefere e-mail ou WhatsApp? Estados Unidos e Ásia: Patrick D. · contatodjliza@gmail.com · +1 (786) 548-2506. Brasil, Europa e todos os outros continentes: Thiago Costa no WhatsApp +55 11 94902-8826", formSent: "Abrindo seu app de e-mail com sua solicitação pronta para enviar\u2026",
+            followTitle: "Siga", rights: "\u00A9 2026 DJ Liza Rodriguez. Todos os direitos reservados.",
+            galSub: "Fotos oficiais em alta resolução. Toque em baixar em qualquer foto para salvar.", galBack: "Voltar ao site", download: "Baixar"
+          },
+          es: {
+            navAbout: "Biografía", navTour: "Fechas", navPartners: "Aliados", navMusic: "Música", navWatch: "Videos", navPhotos: "Sesiones", navMentor: "Mentoría", navBook: "Contratar",
+            heroWhere: "DJ Brasileña · Basada en Miami", heroTag: "\u201CExperiencias elevadas a través de la música.\u201D",
+            heroSub: "14 años de experiencia como DJ internacional.",
+            heroBook: "Contratar Ahora", heroTour: "Fechas de Gira",
+            bannerCtaTitle: "Sesiones de Fotos", bannerCtaText: "Banco de fotos oficial para contratantes, prensa y arte de flyers.", bannerCtaLink: "Abrir el banco de fotos",
+            aboutLabel: "Biografía", aboutTitle: "La Artista",
+            aboutP1: "DJ Liza Rodriguez es una DJ brasileña basada en Miami. Toca Circuit, Tribal y House.",
+            aboutP2: "Su carrera suma casi 14 años. Gira internacionalmente desde alrededor de 2017, viajando ya desde Brasil para tocar en Buenos Aires, Argentina, mucho antes de que Miami fuera su base.",
+            aboutP3: "Elige música con letras positivas y significativas, y construye cada set tema a tema para la pista que tiene enfrente.",
+            aboutQuote: "\u201CLa música es mi medicina.\u201D",
+            statYears: "Años de carrera", statSince: "De gira internacional desde", statBased: "Basada en",
+            tourLabel: "De Gira", tourTitle: "Fechas de Gira", tourSub: "Fechas confirmadas, de 2026 a 2027.", tourNye: "Año Nuevo",
+            tourBookBtn: "Contrata a Liza para Tu Evento", tourAvail: "Agenda 2027 abierta.",
+            monthDec: "DIC", monthJan: "ENE", monthMar: "MAR", monthJun: "JUN",
+            partnersLabel: "Aliados", partnersTitle: "Marcas Aliadas", partnersSub: "Fiestas, venues y agencias con los que Liza trabaja.",
+            musicLabel: "Escucha", musicTitle: "Música", musicSub: "Dale play. Sus sets grabados y sesiones en vivo, directo desde SoundCloud.",
+            scOpen: "Abrir SoundCloud", scNote: "Si el reproductor no carga, escucha en " + SC_LINK + ".",
+            musicP: "Todos los sets grabados de Liza están en SoundCloud, incluidas las sesiones DIVINE. Los sets nuevos suben ahí primero. Fotos y clips de la gira están en Instagram.",
+            listenSets: "Escucha sus sets",
+            watchLabel: "Mira", watchTitle: "En Cámara", watchSub: "El show digital completo Ultraviolet, Studio Shikoba, DIVINE, lo mejor de Tour Surya y Festa da Lili.",
+            watchOnYt: "Ver en YouTube", playLabel: "Reproducir",
+            tagFullShow: "Show Completo · Show Digital", uvDesc: "El show completo. Míralo entero en YouTube.",
+            tagStudio: "Sesión de Estudio", shikobaDesc: "Grabado en vivo en estudio",
+            tagRecorded: "Set Grabado", divineDesc: "Del set DIVINE · Fragmento",
+            tagHighlights: "Lo Mejor del Evento", tourSuryaDesc: "Momentos destacados de la noche · Brasilia, Brasil",
+            tagYt: "En YouTube", festaDesc: "Mira el video en YouTube",
+            photosLabel: "Fotos de Prensa", photosTitle: "Sesiones de Fotos", photosSub: "Fotos oficiales de las sesiones para contratantes, prensa y arte de flyers, en alta resolución.",
+            galleryTitle: "Galería de Fotos", galleryMeta: "15 fotos · alta resolución", galleryOpen: "Abrir la Galería",
+            mentorLabel: "El Plus", mentorTitle: "Mentoría",
+            mentorP1: "Liza también es mentora de DJs que están empezando.",
+            mentorP2: "La mentoría cubre lo que sus años en el circuito le enseñaron: mezcla, presencia escénica y el lado de negocio del trabajo.",
+            mentorBtn: "Conoce la Mentoría",
+            bookLabel: "Contrataciones", bookTitle: "Contrata a DJ Liza Rodriguez", bookLead: "Para contrataciones, disponibilidad y prensa, contacta directo con el management de tu región.",
+            mgmtSub: "Management Artístico", patrickRegion: "Estados Unidos · Asia", thiagoSub: "Management Artístico · Beat Makers Music Agency", thiagoRegion: "Brasil · Europa · y todos los demás continentes", emailLabel: "Correo", phoneLabel: "Teléfono / WhatsApp",
+            pressTitle: "Press Kit", pressBtn: "Ver el Press Kit · PDF", pressText: "El press kit oficial (EPK 2026), con bio completa y rider técnico, se abre en PDF. Las fotos en alta resolución están en el " + PB_LINK_OPEN + "banco de fotos</a>.",
+            formTitle: "Solicitud de Contratación", formSub: "Completa los datos de tu evento y envía tu solicitud al management. Al enviar, se abre tu app de correo con todo listo para enviar.", formName: "Tu nombre", formNamePh: "Tu nombre completo", formEmail: "Tu correo", formEmailPh: "tu@ejemplo.com", formDate: "Fecha del evento", formCity: "Ciudad / Venue", formCityPh: "Ciudad y venue o nombre de la fiesta", formMsg: "Cuéntanos del evento", formMsgPh: "Detalles del evento, público esperado, duración del set, todo lo que el management debe saber", formSend: "Enviar Solicitud", formNote: "¿Prefieres correo o WhatsApp? Estados Unidos y Asia: Patrick D. · contatodjliza@gmail.com · +1 (786) 548-2506. Brasil, Europa y todos los demás continentes: Thiago Costa por WhatsApp +55 11 94902-8826", formSent: "Abriendo tu app de correo con tu solicitud lista para enviar\u2026",
+            followTitle: "Síguela", rights: "\u00A9 2026 DJ Liza Rodriguez. Todos los derechos reservados.",
+            galSub: "Fotos oficiales en alta resolución. Toca descargar en cualquier foto para guardarla.", galBack: "Volver al sitio", download: "Descargar"
+          }
+        };
+        var currentLang = "en";
+        function setLang(lang) {
+          if (!dict[lang]) lang = "en";
+          currentLang = lang;
+          document.documentElement.setAttribute("lang", lang === "pt" ? "pt-BR" : lang);
+          var d = dict[lang];
+          var els = document.querySelectorAll("[data-i18n]");
+          for (var i = 0; i < els.length; i++) {
+            var key = els[i].getAttribute("data-i18n");
+            if (d[key] != null) els[i].textContent = d[key];
+          }
+          var hels = document.querySelectorAll("[data-i18n-html]");
+          for (var j = 0; j < hels.length; j++) {
+            var hkey = hels[j].getAttribute("data-i18n-html");
+            if (d[hkey] != null) hels[j].innerHTML = d[hkey];
+          }
+          var phels = document.querySelectorAll("[data-i18n-ph]");
+          for (var m = 0; m < phels.length; m++) {
+            var pkey = phels[m].getAttribute("data-i18n-ph");
+            if (d[pkey] != null) phels[m].setAttribute("placeholder", d[pkey]);
+          }
+          var btns = document.querySelectorAll("[data-set-lang]");
+          for (var k = 0; k < btns.length; k++) {
+            var active = btns[k].getAttribute("data-set-lang") === lang;
+            btns[k].classList.toggle("is-active", active);
+            btns[k].setAttribute("aria-pressed", active ? "true" : "false");
+          }
+        }
+        document.addEventListener("click", function (e) {
+          var b = e.target.closest("[data-set-lang]");
+          if (b) setLang(b.getAttribute("data-set-lang"));
+        });
+        setLang("en");
+      })();
+    </script>
+    <script>
+      (function () {
+        var gallery = document.getElementById("gallery-view");
+        var main = document.querySelector("main");
+        var footer = document.querySelector("footer");
+        var lastScroll = 0;
+
+        function openGallery() {
+          lastScroll = window.scrollY || window.pageYOffset;
+          main.hidden = true;
+          footer.hidden = true;
+          gallery.hidden = false;
+          window.scrollTo(0, 0);
+          var back = gallery.querySelector("[data-close-gallery]");
+          if (back) back.focus({ preventScroll: true });
+        }
+
+        function closeGallery(toPhotos) {
+          gallery.hidden = true;
+          main.hidden = false;
+          footer.hidden = false;
+          if (toPhotos) {
+            var sec = document.getElementById("photos");
+            if (sec) sec.scrollIntoView();
+          } else {
+            window.scrollTo(0, lastScroll);
+          }
+        }
+
+        document.addEventListener("click", function (e) {
+          // Video cards own their clicks: pressing play on a video never opens or closes the gallery.
+          if (e.target.closest(".video-card")) return;
+          var opener = e.target.closest("[data-open-gallery]");
+          if (opener) {
+            e.preventDefault();
+            if (gallery.hidden) openGallery();
+            return;
+          }
+          if (e.target.closest("[data-close-gallery]")) {
+            closeGallery(false);
+            return;
+          }
+          // Any other in-page link while the gallery is open returns to the site first.
+          if (!gallery.hidden) {
+            var link = e.target.closest('a[href^="#"]');
+            if (link) closeGallery(false);
+          }
+        });
+
+        document.addEventListener("keydown", function (e) {
+          if (e.key === "Escape" && !gallery.hidden) closeGallery(false);
+        });
+      })();
+    </script>
+    <script>
+      (function () {
+        // Click-to-play videos: no video bytes download until the visitor presses play,
+        // and the player opens right here in the card. No navigation, no scroll jump,
+        // nothing closes. This is what fixes the DIVINE card bouncing back to the top.
+        document.addEventListener("click", function (e) {
+          var btn = e.target.closest("[data-play-video]");
+          if (!btn) return;
+          e.preventDefault();
+          e.stopPropagation();
+          var video = document.createElement("video");
+          video.controls = true;
+          video.playsInline = true;
+          video.preload = "auto";
+          video.src = btn.getAttribute("data-src");
+          var poster = btn.getAttribute("data-poster");
+          if (poster) video.poster = poster;
+          var label = btn.getAttribute("aria-label");
+          if (label) video.setAttribute("aria-label", label.replace(/^Play video:\s*/, ""));
+          btn.replaceWith(video);
+          var p = video.play();
+          if (p && p.catch) p.catch(function () {});
+        });
+      })();
+    </script>
+
+    <script>
+      (function () {
+        var form = document.getElementById("booking-inquiry-form");
+        if (!form) return;
+        form.addEventListener("submit", function (e) {
+          e.preventDefault();
+          var v = function (id) { var el = document.getElementById(id); return el ? el.value.trim() : ""; };
+          var name = v("bf-name"), email = v("bf-email"), date = v("bf-date"), city = v("bf-city"), msg = v("bf-message");
+          var subject = "Booking inquiry for DJ Liza Rodriguez" + (city ? " · " + city : "") + (date ? " · " + date : "");
+          var lines = [];
+          if (name) lines.push("Name: " + name);
+          if (email) lines.push("Email: " + email);
+          if (date) lines.push("Event date: " + date);
+          if (city) lines.push("City / Venue: " + city);
+          if (msg) lines.push("", msg);
+          var href = "mailto:contatodjliza@gmail.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(lines.join("\n"));
+          var sent = document.getElementById("form-sent");
+          if (sent) sent.hidden = false;
+          window.location.href = href;
+        });
+      })();
+    </script>
+  </body>
+</html>
