@@ -1354,5 +1354,20 @@
         });
       })();
     </script>
-  </body>
+  
+<style>
+#liza-audio-btn{position:fixed;right:18px;bottom:18px;z-index:9999;display:flex;align-items:center;gap:8px;background:rgba(6,17,38,.88);border:1px solid rgba(192,192,205,.55);color:#e8e9ee;border-radius:999px;padding:10px 16px;font-family:inherit;font-size:11px;letter-spacing:.18em;cursor:pointer;backdrop-filter:blur(6px)}
+#liza-audio-btn .bars{display:inline-flex;gap:2px;align-items:flex-end;height:12px}
+#liza-audio-btn .bars i{display:block;width:3px;height:5px;background:#c0c0cd}
+#liza-audio-btn.playing .bars i{animation:lzb .9s ease-in-out infinite alternate}
+#liza-audio-btn.playing .bars i:nth-child(2){animation-delay:.25s}
+#liza-audio-btn.playing .bars i:nth-child(3){animation-delay:.5s}
+@keyframes lzb{from{height:4px}to{height:12px}}
+</style>
+<audio id="liza-track" loop preload="none" src="assets/asset-b38289ae2d.mp3"></audio>
+<button id="liza-audio-btn" aria-label="Play site music"><span class="bars"><i></i><i></i><i></i></span><span id="liza-audio-label">PLAY MUSIC</span></button>
+<script>
+(function(){var a=document.getElementById('liza-track'),b=document.getElementById('liza-audio-btn'),l=document.getElementById('liza-audio-label');b.addEventListener('click',function(){if(a.paused){a.play();b.classList.add('playing');l.textContent='NOW PLAYING';}else{a.pause();b.classList.remove('playing');l.textContent='PLAY MUSIC';}});})();
+</script>
+</body>
 </html>
